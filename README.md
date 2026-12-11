@@ -1,3 +1,3 @@
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/a7605427-fa69-416f-85ec-955ea51490c1" width="600" alt="MidnightOwl" />
+  <img src="https://media1.tenor.com/m/W-pF1xnuKYUAAAAC/bad-day-computer.gif" alt="Bad day computer rage meme" width="400" />
 </p>
